@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Adavair Show</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="stars"></div>
+
+    <!-- ================= LOGIN ================= -->
+
+    <section class="login-screen" id="loginScreen">
+
+        <div class="login-card">
+
+            <div class="logo">
+                <span>ADA</span>VAIR
+            </div>
+
+            <p class="login-subtitle">
+                SHOW EXPERIENCE
+            </p>
+
+            <div class="login-icon">
+                ✦
+            </div>
+
+            <h1>Bem-vindo ao show</h1>
+
+            <p class="description">
+                Entre para acessar o universo exclusivo
+                do Adavair Show.
+            </p>
+
+            <div class="input-box">
+                <label>E-mail</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Digite seu e-mail"
+                >
+            </div>
+
+            <div class="input-box">
+                <label>Senha</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Digite sua senha"
+                >
+            </div>
+
+            <button class="login-button" onclick="login()">
+                ENTRAR NO SHOW
+                <span>→</span>
+            </button>
+
+            <p class="error" id="error"></p>
+
+            <div class="demo-login">
+                <small>ACESSO DEMONSTRATIVO</small>
+
+                <p>
+                    E-mail:
+                    <strong>fã@adavair.com</strong>
+                </p>
+
+                <p>
+                    Senha:
+                    <strong>adavair123</strong>
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SITE ================= -->
+
+    <div class="website" id="website">
+
+        <header>
+
+            <div class="header-logo">
+                ADAVAIR<span>SHOW</span>
+            </div>
+
+            <nav>
+                <a href="#inicio">Início</a>
+                <a href="#experiencia">Experiência</a>
+                <a href="#novidades">Novidades</a>
+            </nav>
+
+            <button class="logout" onclick="logout()">
+                Sair
+            </button>
+
+        </header>
+
+
+        <!-- HERO -->
+
+        <main>
+
+            <section class="hero" id="inicio">
+
+                <div class="hero-content">
+
+                    <div class="badge">
+                        ✦ O ESPETÁCULO COMEÇA AGORA
+                    </div>
+
+                    <h1>
+                        ADAVAIR
+                        <span>SHOW</span>
+                    </h1>
+
+                    <p>
+                        Música, energia, criatividade e momentos
+                        inesquecíveis em uma experiência feita
+                        para você.
+                    </p>
+
+                    <a href="#experiencia" class="main-button">
+                        EXPLORAR O SHOW
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+                <div class="show-circle">
+
+                    <div class="circle-text">
+                        ADAVAIR • SHOW • EXPERIENCE •
+                    </div>
+
+                    <div class="star-big">
+                        ★
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- EXPERIÊNCIA -->
+
+            <section class="section" id="experiencia">
+
+                <div class="section-title">
+
+                    <span>01</span>
+
+                    <h2>
+                        Uma experiência
+                        <strong>inesquecível.</strong>
+                    </h2>
+
+                </div>
+
+
+                <div class="cards">
+
+                    <article class="card">
+
+                        <div class="card-number">
+                            01
+                        </div>
+
+                        <div class="card-icon">
+                            🎤
+                        </div>
+
+                        <h3>
+                            Ao Vivo
+                        </h3>
+
+                        <p>
+                            Energia de palco e momentos
+                            criados para fazer você sentir
+                            o show de verdade.
+                        </p>
+
+                    </article>
+
+
+                    <article class="card">
+
+                        <div class="card-number">
+                            02
+                        </div>
+
+                        <div class="card-icon">
+                            ⚡
+                        </div>
+
+                        <h3>
+                            Energia
+                        </h3>
+
+                        <p>
+                            Luzes, cores e uma atmosfera
+                            futurista para transformar
+                            cada momento.
+                        </p>
+
+                    </article>
+
+
+                    <article class="card">
+
+                        <div class="card-number">
+                            03
+                        </div>
+
+                        <div class="card-icon">
+                            🚀
+                        </div>
+
+                        <h3>
+                            Futuro
+                        </h3>
+
+                        <p>
+                            Uma nova maneira de experimentar
+                            entretenimento e criatividade.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- NOVIDADES -->
+
+            <section class="news" id="novidades">
+
+                <div class="news-content">
+
+                    <span>
+                        ADAVAIR SHOW
+                    </span>
+
+                    <h2>
+                        O próximo nível
+                        começa aqui.
+                    </h2>
+
+                    <p>
+                        Prepare-se para novas experiências,
+                        novidades e conteúdos exclusivos.
+                    </p>
+
+                    <button onclick="showMessage()">
+                        QUERO SABER MAIS
+                    </button>
+
+                    <p class="message" id="message"></p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <footer>
+
+            <div>
+                ADAVAIR SHOW
+            </div>
+
+            <p>
+                © 2026 Adavair Show — Projeto demonstrativo.
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
